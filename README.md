@@ -1,18 +1,15 @@
 # CS230Group4
 Juhi + Rumaiysa Project 4
 
-Syeda Juhi Moosavi, Rumaiysa Usman Ghani
-Professor Lynne Grewe
-CS230: Computing and Social Responsibility
-26 November 2026
-Project 4 - Entrepreneurship & Ethics
-1: Ethical Business Plan
+# 1: Ethical Business Plan
 A. Company Name
 JR Inc. 
+
 B. Long-Term Vision Statement
 B.1 Goals
+
 Over the next three to five years, JR Inc. wants to become a trusted place for people to keep the files they can least afford to lose or expose: medical records, financial documents, identification, school and work files, and family photos. Our first goal is to give customers real control. They should be able to decide who can open a file, how long that access lasts, and whether it can be downloaded or shared, and they should be able to review a log of what happened to their files. Our second goal is to make that protection affordable and usable for people at many income levels, in many regions, and with many levels of technical comfort, rather than only for experts or high-income households. Our third goal is to earn trust that can be checked. We plan to commission independent security audits, publish transparency reports about legal requests, and describe plainly what our system can and cannot do. Finally, we want a sustainable business that is funded by subscriptions and not by selling or mining customer information.
-1.B.2 Idea Origination 
+## 1.B.2 Idea Origination 
 JR Inc. came out of our team’s brainstorming around privacy and personal data. Early ideas included an email alias service that hides users’ real addresses, a privacy-focused operating system that limits tracking, and a personal data vault. As we compared them, we kept returning to the same observation: ordinary people already keep extremely sensitive documents in cloud storage, often with services that are technically able to read those files. We recognized an identified need and an opportunity created by mature, well-understood encryption tools. Customers want convenient cloud storage, but they also want a guarantee that the company storing their files cannot see them. We combined the vault concept with cloud storage and added the features we thought mattered most: user-controlled sharing, expiring permissions, and activity logs. Our individual Project 3 work then showed us that the hard problems are not only cryptographic. Account recovery, honest communication, and fair pricing determine whether a private service is truly usable and fair for everyone.
 1.B.3 Purpose/Values/Mission
 JR Inc. exists so that people can keep private files private without having to be security experts or pay a premium for the privilege. That makes our mission to be that everyone, regardless of income, region, or technical skill, has a private and reliable place for their most important files that only they control. Our audience are customers who are adults of many ages and backgrounds, including students and part-time workers on a free plan, caregivers storing relatives’ records, and households paying for more storage across several devices. Our core value as a company is attention to privacy, which essentially follows the ACM Code of Ethics, which asks computing professionals to respect privacy and to avoid harm [1]
